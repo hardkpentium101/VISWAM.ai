@@ -1,2 +1,1 @@
-# VISWAM.ai
-Annotation platform
+
